@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+
+
+<head>
+  <html lang="en">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>News Latter page</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="stylesheets/style.css">
+  <link rel="stylesheet" href="stylesheets/news.css">
+</head>
+<style>
+  .swiper {
+    width: 100%;
+    height: 100%;
+  }
+
+  .swiper-slide {
+    max-width: 100%;
+    width: 400px;
+    height: 760px;
+    text-align: center;
+    font-size: 18px;
+    background: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: zoom-in;
+  }
+
+  .swiper-slide img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  .slider_remove_btn{
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    font-size: 39px;
+    color: #fff;
+    z-index: 9;
+  }
+  @media (max-width:635px) {
+    .slider_remove_btn{
+        color: #000;
+    }
+  }
+</style>
+
+<body>
+  <div id="loder">
+        <div id="box"></div>
+    </div> 
+  <header>
+    <nav class="second-nav ">
+      <div id="logo">
+        <div id="logo_image">
+          <a href="./index.html"><img src="image/logoimage.png" alt="Website Logo"></a>
+        </div>
+        <h1>House of Highflyers <br> International Virtual Academy</h1>
+      </div>
+      <!-- navigation-1   -->
+      <div class="navigation ">
+        <a href="./index.html">Home</a>
+        <a href="./about.html">About</a>
+        <a href="./program.html">Programs</a>
+        <a href="./team.html">Team</a>
+        <a href="./contect.html">Contact</a>
+        <div id="sub_nav">
+          <li id="remove_images_btn"> <span id="remove_images_btn_inner_span"></span> <i class="fa-solid fa-images"></i></li>
+          <li style="display: none;" id="Show_images_btn"><span id="remove_images_btn_inner_span"></span> <i class="fa-solid fa-images"></i></li>
+          <li id="background_color"> <i class="fa-solid fa-brush"></i></li>
+          <div class="background_colors_box">
+            <div id="button-1"></div>
+            <div id="button-2"></div>
+            <div id="button-3"></div>
+          </div>
+
+        </div>
+        <i class="fa-solid fa-xmark" id="cross_icon"></i>
+      </div>
+      <i class="fa-solid fa-bars " id="menue"></i>
+    </nav>
+    <div class="scroll-container">
+      <!-- Left Flags -->
+      <div class="flag-container left">
+        <div class="flag-image" style="animation-delay: 0s">
+          <img src="image/saudi_flag.png" alt="Saudi Arabia">
+        </div>
+        <div class="flag-image" style="animation-delay: 1s">
+          <img src="image/pakistan_flag.png" alt="Pakistan">
+        </div>
+        <div class="flag-image" style="animation-delay: 2s">
+          <img src="image/american_flag.png" alt="american">
+        </div>
+        <div class="flag-image" style="animation-delay: 2.5s">
+          <img src="image/oman_flag.png" alt="Oman">
+        </div>
+        <div class="flag-image" style="animation-delay: 3s">
+          <img src="image/qatar_flag.jpg" alt="Qatar">
+        </div>
+      </div>
+
+      <!-- Scrolling Text -->
+      <div class="scroll-text">
+        <p>Admissions are now open at House of Highflyers International Virtual Academy! Apply now to secure your spot and start your journey with us. &nbsp; &nbsp; Admissions are now open at House of Highflyers International Virtual Academy! Apply now to secure your spot and start your journey with us. &nbsp; &nbsp; Admissions are now open at House of Highflyers International Virtual Academy! Apply now to secure your spot and start your journey with us. &nbsp; </p>
+      </div>
+
+      <!-- Right Flags -->
+      <div class="flag-container right">
+        <div class="flag-image" style="animation-delay: 0s">
+          <img src="image/saudi_flag.png" alt="Saudi Arabia">
+        </div>
+        <div class="flag-image" style="animation-delay: 1s">
+          <img src="image/pakistan_flag.png" alt="Pakistan">
+        </div>
+        <div class="flag-image" style="animation-delay: 2s">
+          <img src="image/american_flag.png" alt="american">
+        </div>
+        <div class="flag-image" style="animation-delay: 2.5s">
+          <img src="image/oman_flag.png" alt="Oman">
+        </div>
+        <div class="flag-image" style="animation-delay: 3s">
+          <img src="image/qatar_flag.jpg" alt="Qatar">
+        </div>
+      </div>
+    </div>
+    <section id="header_banner">
+      <img src="./image/111111.jpg" alt="Header banner image-1">
+      <span></span>
+      <h1>Newsletter of House of Highflyers International Virtual Academy</h1>
+    </section>
+  </header>
+  <!-- Container -->
+  <div id="container_1">
+    <div id="left">
+      <img src="./image/news_page_1.jpg" alt="This is our  news letter number 1">
+    </div>
+    <div id="right">
+      <img src="./image/news_page_2.jpg" alt="This is our  news letter number 2">
+    </div>
+    <div class="display_box news_image_display_hidden">
+        <i class="fa-solid fa-xmark slider_remove_btn"></i>
+      <div id="image">
+        <div class="swiper mySwiper">
+          <div class="swiper-wrapper">
+            <div class="swiper-slide ">
+              <img src="./image/news_page_1.jpg" alt="">
+            </div>
+            <div class="swiper-slide ">
+              <img src="./image/mother_image_2.jpg" alt="">
+            </div>
+
+          </div>
+          <div class="swiper-button-next"></div>
+          <div class="swiper-button-prev"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+  </main>
+  <footer class="footer">
+    <div class="footer-column">
+      <h2><em>House Of Highflyers</em></h2>
+      <p>
+        An international virtual academy is striving to change the dynamics of the Education sector and
+        maximizing the learning outcomes of the curriculum, to achieve the purpose.
+      </p>
+    </div>
+
+
+
+    <div class="footer-column contact">
+      <h2>CONTACT US</h2>
+      <p><strong>Location:</strong> Karachi - Pakistan.</p>
+      <!-- <p><strong>Phone:</strong> +92 347 2722875</p> -->
+      <!-- <p><strong>Email:</strong> houseofhighflyers@gmail.com</p> -->
+    </div>
+
+    <div class="footer-column logo">
+
+      <img src="./image/logoimage.png" alt="Website logo image">
+
+    </div>
+  </footer>
+  <div id="go_to_top_btn">
+    <button id="topbtn"> <i class="fa-solid fa-angle-up"></i>
+    </button>
+  </div>
+
+  <div id="zoom_box">
+    <button id="zoom_in_btn"><i class="fa-solid fa-magnifying-glass-plus"></i></button>
+    <button id="zoom_out_btn"><i class="fa-solid fa-magnifying-glass-minus"></i></button>
+  </div>
+  <div id="en_roll_btn">
+    <a href="./enroll.html">Enroll Now</a>
+  </div>
+  <nav id="bottom-nav">
+    <span>
+      <i class="fa-solid fa-envelope"></i>
+      <a target="_blank" rel="noopener noreferrer" href="https://quasain-consultants.com/">
+        quasain-consultants
+      </a>
+    </span>
+  </nav>
+</body>
+<script src="scripts/script.js"></script>
+
+<!-- Swiper JS -->
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+<!-- Initialize Swiper -->
+<script>
+var swiper = new Swiper(".mySwiper", {
+    loop: true,
+    navigation: {
+        nextEl: ".swiper-button-next",
+        prevEl: ".swiper-button-prev",
+    },
+    on: {
+        touchMove: function () {
+            // Disable click events while swiping
+            document.querySelectorAll('.swiper-slide img').forEach(img => {
+                img.style.pointerEvents = "none";
+            });
+        },
+        touchEnd: function () {
+            // Re-enable click events after swiping stops
+            setTimeout(() => {
+                document.querySelectorAll('.swiper-slide img').forEach(img => {
+                    img.style.pointerEvents = "auto";
+                });
+            }, 300); // Small delay for smooth behavior
+        }
+    }
+});
+
+// Prevent Swiper from moving when clicking an image inside a slide
+document.querySelectorAll('.swiper-slide img').forEach(img => {
+    img.addEventListener('click', function (e) {
+        e.stopPropagation(); // Stops event from bubbling up to Swiper
+    });
+});
+
+
+document.querySelectorAll('.swiper-slide img').forEach(img => {
+    img.addEventListener('click', function (e) {
+        if (e.target.classList.contains('zoomed')) {
+            e.target.style.transform = "scale(1)"; // Zoom out
+            e.target.classList.remove('zoomed'); 
+        } else {
+            e.target.style.transform = "scale(2)"; // Zoom in
+            e.target.style.transformOrigin = `${e.offsetX}px ${e.offsetY}px`; // Zoom at click point
+            e.target.classList.add('zoomed');
+        }
+        e.target.style.transition = "transform 0.3s ease-in-out"; 
+    });
+});
+
+</script>
+
+
+
+</html>
